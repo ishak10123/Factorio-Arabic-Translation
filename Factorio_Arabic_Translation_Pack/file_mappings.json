@@ -1,0 +1,150 @@
+{
+  "game_data_path": "",
+  "mappings": [
+    {
+      "project_path": "ar/core.cfg",
+      "game_relative_path": "core/locale/ar/core.cfg",
+      "description": "Core engine UI, menus, settings, and general messages"
+    },
+    {
+      "project_path": "ar/info.json",
+      "game_relative_path": "core/locale/ar/info.json",
+      "description": "Language and font configurations for Arabic locale"
+    },
+    {
+      "project_path": "ar/base.cfg",
+      "game_relative_path": "base/locale/ar/base.cfg",
+      "description": "Base game item names, descriptions, tech trees, and recipes"
+    },
+    {
+      "project_path": "ar/space-age.cfg",
+      "game_relative_path": "space-age/locale/ar/space-age.cfg",
+      "description": "Space Age DLC expansion content (planets, space buildings, items)"
+    },
+    {
+      "project_path": "ar/elevated-rails.cfg",
+      "game_relative_path": "elevated-rails/locale/ar/elevated-rails.cfg",
+      "description": "Elevated rails and bridges items and descriptions"
+    },
+    {
+      "project_path": "ar/quality.cfg",
+      "game_relative_path": "quality/locale/ar/quality.cfg",
+      "description": "Quality tier mechanics and item quality descriptions"
+    },
+    {
+      "project_path": "ar/campaigns/tight-spot.cfg",
+      "game_relative_path": "base/campaigns/tight-spot/locale/ar/tight-spot.cfg",
+      "description": "Tight Spot challenge scenario locale"
+    },
+    {
+      "project_path": "ar/campaigns/transport-belt-madness.cfg",
+      "game_relative_path": "base/campaigns/transport-belt-madness/locale/ar/transport-belt-madness.cfg",
+      "description": "Transport Belt Madness challenge generic locale"
+    },
+    {
+      "project_path": "ar/campaigns/transport-belt-madness_level-01.cfg",
+      "game_relative_path": "base/campaigns/transport-belt-madness/level-01/locale/ar/transport-belt-madness_level-01.cfg",
+      "description": "Transport Belt Madness level 1 specific locale"
+    },
+    {
+      "project_path": "ar/campaigns/transport-belt-madness_level-02.cfg",
+      "game_relative_path": "base/campaigns/transport-belt-madness/level-02/locale/ar/transport-belt-madness_level-02.cfg",
+      "description": "Transport Belt Madness level 2 specific locale"
+    },
+    {
+      "project_path": "ar/campaigns/transport-belt-madness_level-03.cfg",
+      "game_relative_path": "base/campaigns/transport-belt-madness/level-03/locale/ar/transport-belt-madness_level-03.cfg",
+      "description": "Transport Belt Madness level 3 specific locale"
+    },
+    {
+      "project_path": "ar/campaigns/tutorial.cfg",
+      "game_relative_path": "base/campaigns/tutorial/locale/ar/tutorial.cfg",
+      "description": "Base game main tutorial generic locale"
+    },
+    {
+      "project_path": "ar/campaigns/demo_level-01.cfg",
+      "game_relative_path": "base/campaigns/tutorial/level-01/locale/ar/demo_level-01.cfg",
+      "description": "Tutorial level 1 specific locale"
+    },
+    {
+      "project_path": "ar/campaigns/demo_level-02.cfg",
+      "game_relative_path": "base/campaigns/tutorial/level-02/locale/ar/demo_level-02.cfg",
+      "description": "Tutorial level 2 specific locale"
+    },
+    {
+      "project_path": "ar/campaigns/demo_level-03.cfg",
+      "game_relative_path": "base/campaigns/tutorial/level-03/locale/ar/demo_level-03.cfg",
+      "description": "Tutorial level 3 specific locale"
+    },
+    {
+      "project_path": "ar/campaigns/demo_level-04.cfg",
+      "game_relative_path": "base/campaigns/tutorial/level-04/locale/ar/demo_level-04.cfg",
+      "description": "Tutorial level 4 specific locale"
+    },
+    {
+      "project_path": "ar/campaigns/demo_level-05.cfg",
+      "game_relative_path": "base/campaigns/tutorial/level-05/locale/ar/demo_level-05.cfg",
+      "description": "Tutorial level 5 specific locale"
+    },
+    {
+      "project_path": "ar/scenarios/freeplay.cfg",
+      "game_relative_path": "base/scenarios/freeplay/locale/ar/freeplay.cfg",
+      "description": "Freeplay main game mode locale"
+    },
+    {
+      "project_path": "ar/scenarios/sandbox.cfg",
+      "game_relative_path": "base/scenarios/sandbox/locale/ar/sandbox.cfg",
+      "description": "Sandbox game mode locale"
+    },
+    {
+      "project_path": "ar/scenarios/pvp.cfg",
+      "game_relative_path": "base/scenarios/pvp/locale/ar/pvp.cfg",
+      "description": "PvP (Player vs Player) multiplayer scenario locale"
+    },
+    {
+      "project_path": "ar/scenarios/wave-defense.cfg",
+      "game_relative_path": "base/scenarios/wave-defense/locale/ar/wave-defense.cfg",
+      "description": "Wave Defense arcade game mode locale"
+    },
+    {
+      "project_path": "ar/scenarios/rocket-rush.cfg",
+      "game_relative_path": "base/scenarios/rocket-rush/locale/ar/rocket-rush.cfg",
+      "description": "Rocket Rush challenge scenario locale"
+    },
+    {
+      "project_path": "ar/scenarios/supply.cfg",
+      "game_relative_path": "base/scenarios/supply/locale/ar/supply.cfg",
+      "description": "Supply challenge scenario locale"
+    },
+    {
+      "project_path": "ar/scenarios/team-production.cfg",
+      "game_relative_path": "base/scenarios/team-production/locale/ar/team-production.cfg",
+      "description": "Team Production co-op scenario locale"
+    },
+    {
+      "project_path": "ar/tutorials/trains-basic-signals.cfg",
+      "game_relative_path": "base/tutorials/trains-basic-signals/locale/ar/trains-basic-signals.cfg",
+      "description": "Basic rail signals tutorial locale"
+    },
+    {
+      "project_path": "ar/tutorials/trains-advanced-signals.cfg",
+      "game_relative_path": "base/tutorials/trains-advanced-signals/locale/ar/trains-advanced-signals.cfg",
+      "description": "Advanced chain rail signals tutorial locale"
+    },
+    {
+      "project_path": "ar/tutorials/trains-stations.cfg",
+      "game_relative_path": "base/tutorials/trains-stations/locale/ar/trains-stations.cfg",
+      "description": "Train stations and scheduling tutorial locale"
+    },
+    {
+      "project_path": "ar/tutorials/entity-transfers.cfg",
+      "game_relative_path": "base/tutorials/entity-transfers/locale/ar/entity-transfers.cfg",
+      "description": "Entity interaction and manual inventory transfer tutorial locale"
+    },
+    {
+      "project_path": "ar/tutorials/stack-transfers.cfg",
+      "game_relative_path": "base/tutorials/stack-transfers/locale/ar/stack-transfers.cfg",
+      "description": "Fast stack transferring inventory tutorial locale"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Backups & Temporary files
+backup/
+*.tmp
+*.bak
+*.log
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Large Build Artifacts / Distribution Packages
+# Note: These should be uploaded to GitHub Releases rather than committed directly into git history.
+*.zip
+Factorio_Arabic_Translation_Pack.zip
+
+# OS Specific files
+.DS_Store
+Thumbs.db
